@@ -1,0 +1,7 @@
+# Data Request (upsert)
+The best way to access data of any ALL.INF objects, as tables, reports, etc. Is using the API, method DATAACCESS. Bellow a payload with a request of Business Partner object (customers):
+
+`{"action":"DataAccess","dataaccess_type":"object_metainfo","object_id":"53a08e02-7f5b-485b-a2e4-4656a94d1e25"}`
+
+The response, will be a JSON as described bellow: (ps: the response structure, will be different for any object):
+`{"return":[{"records_total":1,"callback_key":"first_list_load","records":[{"main_address_city":"São Paulo","credit_score":6.6,"photo_logo":"IMG_22112017_122305_0.png","main_address_complement":"Cj. 52","main_address_number":"1343","main_address_zip":"01311-200","main_address_long":-46.65476160000003,"main_address_district":"Bela Vista","cell_phone":"(11) 98457-0491","main_address_lat":-23.5632322,"main_address_state":"SP","full_name":"Bruno Daniel Borges","blocked":false,"phone":"(11) 2983-6083","nick_name":"Bruno Borges","main_address":"Av. Paulista, 1343 - Bela Vista, São Paulo - SP, 01311-200, Brasil","credit_limit":455553.33,"freight_type":"NO_FREIGHT","legal_id_1":"32537472802","id":"cae327a0-f63a-4ddf-bda5-084a46fc8c33","email":"bruno.borges@allinf.com.br"}],"records_amount":1,"api_status":true,"source_request_parameter":"DataAccess","current_page":1,"records_per_request":50}]}`
